@@ -4,11 +4,7 @@
 
 
 
-
-
-<div id="1bba0a2c-ca76-4de3-b048-9852c7bdef54" class="section theory-viewer__block theory-viewer__block_type_markdown">
-
-<div class="Markdown base-markdown base-markdown_with-gallery markdown markdown_size_normal markdown_type_theory full-markdown">
+ 
 
 
 
@@ -93,27 +89,14 @@
 
 
 
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
+ 
 
 
 
 JAVASCRIPT
 
 
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+  
 
 ``` code-block__code-wrapper
 const config = {
@@ -125,7 +108,6 @@ const config = {
 }; 
 ```
 
-<div>
 
 
 
@@ -133,31 +115,12 @@ const config = {
 
 
 
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 177px; --scrollbar-control-size: 177px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
 
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
@@ -176,28 +139,12 @@ const config = {
 В конце каждого запроса нужно проверять, всё ли в порядке с ответом. Для этого создайте функциональное выражение и сохраните его в переменную `getResponseData`:
 
 
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
+ 
 
 
 
-JAVASCRIPT
 
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 const config = {
@@ -214,39 +161,12 @@ const getResponseData = (res) => {
 }; 
 ```
 
-<div>
 
 
 
 
 
 
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 297px; --scrollbar-control-size: 297px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
-
-
-
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
 
 
 
@@ -273,28 +193,9 @@ const getResponseData = (res) => {
 Для получения данных вашего пользователя напишите в файле `api.js` запрос к API-серверу по адресу `${config.baseUrl}/users/me`:
 
 
+ 
 
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 export const getUserInfo = () => {
@@ -304,7 +205,6 @@ export const getUserInfo = () => {
 }; 
 ```
 
-<div>
 
 
 
@@ -312,31 +212,12 @@ export const getUserInfo = () => {
 
 
 
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 129px; --scrollbar-control-size: 129px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
 
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
@@ -354,29 +235,7 @@ export const getUserInfo = () => {
 
 При выполнении такого запроса, если он прошёл успешно, в ответе от сервера вы получите объект данных пользователя:
 
-
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 {
@@ -388,7 +247,6 @@ JAVASCRIPT
 } 
 ```
 
-<div>
 
 
 
@@ -396,32 +254,11 @@ JAVASCRIPT
 
 
 
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 177px; --scrollbar-control-size: 177px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
-
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
+ 
 
 
 
@@ -448,27 +285,9 @@ JAVASCRIPT
 
 
 
-<div class="javascript code-block code-block_theme_light">
+ 
 
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 [
@@ -497,7 +316,6 @@ JAVASCRIPT
 ] 
 ```
 
-<div>
 
 
 
@@ -505,31 +323,13 @@ JAVASCRIPT
 
 
 
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 585px; --scrollbar-control-size: 585px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
 
 
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
@@ -561,29 +361,9 @@ JAVASCRIPT
 
 Затем в конце файла `index.js` напишите метод `Promise.all`, передав в него массив с запросами на получение данных пользователя и карточек. В методе `then` напишите логику, отвечающую за отображение полученных данных, а для обработки возможных ошибок используйте метод `catch`, достаточно простого вывода ошибки в консоль:
 
+ 
 
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 Promise.all([getCardList(), getUserInfo()])
@@ -596,7 +376,6 @@ Promise.all([getCardList(), getUserInfo()])
   }); 
 ```
 
-<div>
 
 
 
@@ -606,30 +385,12 @@ Promise.all([getCardList(), getUserInfo()])
 
 
 
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 201px; --scrollbar-control-size: 201px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
 
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
-
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
+ 
 
 
 
@@ -666,29 +427,7 @@ Promise.all([getCardList(), getUserInfo()])
 
 Вот пример такого запроса:
 
-
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 export const setUserInfo = ({ name, about }) => {
@@ -703,7 +442,6 @@ export const setUserInfo = ({ name, about }) => {
 }; 
 ```
 
-<div>
 
 
 
@@ -711,32 +449,13 @@ export const setUserInfo = ({ name, about }) => {
 
 
 
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 249px; --scrollbar-control-size: 249px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
 
 
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
+ 
 
 
 
@@ -753,29 +472,7 @@ export const setUserInfo = ({ name, about }) => {
 
 При выполнении такого запроса, если он прошёл успешно, в ответе от сервера вы получите тело c обновлёнными данными пользователя:
 
-
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 {
@@ -787,7 +484,6 @@ JAVASCRIPT
 } 
 ```
 
-<div>
 
 
 
@@ -797,30 +493,12 @@ JAVASCRIPT
 
 
 
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 177px; --scrollbar-control-size: 177px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
 
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
-
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
+ 
 
 
 
@@ -838,10 +516,7 @@ JAVASCRIPT
 Используйте полученные значения свойств `name` и `about` в функции-обработчике формы редактирования данных пользователя в файле `index.js`:
 
 
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
+ 
 
 
 
@@ -849,17 +524,7 @@ JAVASCRIPT
 
 
 
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 const handleProfileFormSubmit = (evt) => {
@@ -878,40 +543,18 @@ const handleProfileFormSubmit = (evt) => {
 }; 
 ```
 
-<div>
 
 
 
 
 
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 345px; --scrollbar-control-size: 345px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
 
 
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
+ 
 
 
 
@@ -943,28 +586,9 @@ const handleProfileFormSubmit = (evt) => {
 При выполнении такого запроса, если он прошёл успешно, в ответе от сервера вы получите тело c обновлёнными данными пользователя:
 
 
+ 
 
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 {
@@ -976,7 +600,6 @@ JAVASCRIPT
 } 
 ```
 
-<div>
 
 
 
@@ -986,31 +609,11 @@ JAVASCRIPT
 
 
 
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 177px; --scrollbar-control-size: 177px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
-
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
-
+ 
 
 
 
@@ -1047,28 +650,7 @@ JAVASCRIPT
 При выполнении такого запроса, если он прошёл успешно, в ответе от сервера вы получите тело с объектом новой карточки:
 
 
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
   {
@@ -1087,7 +669,6 @@ JAVASCRIPT
   }, 
 ```
 
-<div>
 
 
 
@@ -1095,32 +676,11 @@ JAVASCRIPT
 
 
 
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 345px; --scrollbar-control-size: 345px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
-
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
+ 
 
 
 
@@ -1155,7 +715,7 @@ JAVASCRIPT
 
 
 
-<div class="downloadable-image">
+
 
 ![Иконка удаления показывается, только если карточка создана вами](img1/8eb8c090b289a3588aab90a12819d2dcc2a8f325.png)
 
@@ -1181,29 +741,8 @@ JAVASCRIPT
 
 Для этого напишите в файле `api.js` запрос c методом `DELETE` к адресу `${config.baseUrl}/cards/{{ Идентификатор карточки }}`. В URL запроса нужно подставлять идентификатор карточки, которую нужно удалить:
 
-
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
+ 
 
 ``` code-block__code-wrapper
 {
@@ -1212,7 +751,6 @@ JAVASCRIPT
 } 
 ```
 
-<div>
 
 
 
@@ -1222,31 +760,12 @@ JAVASCRIPT
 
 
 
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 105px; --scrollbar-control-size: 105px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
 
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
-
+ 
 
 
 
@@ -1262,29 +781,7 @@ JAVASCRIPT
 
 В запросе обязательно укажите заголовки с токеном и типом данных запроса. При выполнении такого запроса, если он прошёл успешно, сервер вернёт ответ:
 
-
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
 
 ``` code-block__code-wrapper
 {
@@ -1292,7 +789,6 @@ JAVASCRIPT
 } 
 ```
 
-<div>
 
 
 
@@ -1300,31 +796,12 @@ JAVASCRIPT
 
 
 
-
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 81px; --scrollbar-control-size: 81px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
 
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
@@ -1366,7 +843,7 @@ JAVASCRIPT
 
 
 
-<div class="downloadable-image">
+ 
 
 ![](img1/140122d0db18319ddeedef5a53c12f9012914be3.png)
 
@@ -1392,29 +869,8 @@ JAVASCRIPT
 
 Для постановки и снятия лайка напишите в файле `api.js` запрос к адресу `${config.baseUrl}/cards/likes/{{ Идентификатор карточки }}`. Чтобы не писать два отдельных запроса, можно использовать тернарный оператор и определять метод на основе переданного параметра `isLiked`:
 
-
-
-<div class="javascript code-block code-block_theme_light">
-
-<div class="code-block__tools">
-
-
-
-JAVASCRIPT
-
-
-
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
-
-
-
-<div class="scrollable__content-wrapper">
-
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
-
-<div class="scrollable__content">
+ 
+ 
 
 ``` code-block__code-wrapper
 export const changeLikeCardStatus = (cardID, isLiked) => {
@@ -1425,39 +881,16 @@ export const changeLikeCardStatus = (cardID, isLiked) => {
 }; 
 ```
 
-<div>
 
 
 
 
 
 
+ 
 
 
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 153px; --scrollbar-control-size: 153px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
-
-
-
-
-
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
@@ -1505,7 +938,7 @@ export const changeLikeCardStatus = (cardID, isLiked) => {
 
 
 
-<div class="downloadable-image">
+
 
 ![](img1/1a79ad0e3036696734e6c3fa66b1d3ef8e7af01e.png)
 
@@ -1519,9 +952,9 @@ export const changeLikeCardStatus = (cardID, isLiked) => {
 
 
 
-<div class="javascript code-block code-block_theme_light">
 
-<div class="code-block__tools">
+
+
 
 
 
@@ -1529,17 +962,14 @@ JAVASCRIPT
 
 
 
-<div class="scrollable-default scrollable scrollable_theme_light code-block__scrollable">
-
-<div>
 
 
 
-<div class="scrollable__content-wrapper">
 
-<div class="scrollbar-remover scrollable__content-container" tabindex="0" style="--scroll-bar-width: 16px; --scroll-bar-height: 16px;">
 
-<div class="scrollable__content">
+
+
+ 
 
 ``` code-block__code-wrapper
 {
@@ -1548,7 +978,6 @@ JAVASCRIPT
 } 
 ```
 
-<div>
 
 
 
@@ -1557,30 +986,13 @@ JAVASCRIPT
 
 
 
-
-<div class="section scrollbar-default scrollbar scrollbar_vertical scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_vertical" size="1" style="--scrollbar-offset-size: 105px; --scrollbar-control-size: 105px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
 
 
-
-
-
-
-<div class="section scrollbar-default scrollbar scrollbar_horizontal scrollbar_hidden scrollable__scrollbar scrollable__scrollbar_type_horizontal" size="1" style="--scrollbar-offset-size: 688px; --scrollbar-control-size: 688px; --scrollbar-control-container-size: 100%; --scrollbar-scale: 1; --scrollbar-control-offset: 0;">
-
-<div class="scrollbar__control-container">
-
-<div class="scrollbar__control">
-
-<div class="scrollbar__control-line">
+ 
 
 
 
@@ -1616,7 +1028,7 @@ JAVASCRIPT
 
 
 
-<div class="downloadable-image">
+
 
 ![](img1/f1add41bec45699e8f6d49bb8adbfd91e4a51b73.png)
 
@@ -1634,11 +1046,7 @@ JAVASCRIPT
 
 
 
-
-
-<div class="section theory-viewer__block theory-viewer__block_type_cut-container theory-viewer__block_wide">
-
-<div class="theory-viewer__cut-container-title-wrapper">
+ 
 
 Вариант 1
 
@@ -1653,7 +1061,7 @@ JAVASCRIPT
 
 
 
-<div class="downloadable-image">
+
 
 ![](img1/ea721d42420e8e2ba57515857618cd66cd75ee29.png)
 
@@ -1684,9 +1092,9 @@ JAVASCRIPT
 
 
 
-<div class="javascript code-block code-block_theme_light">
 
-<div class="code-block__tools">
+
+
 
 
 
@@ -1737,7 +1145,7 @@ const handleInfoClick = (cardId) => {
 
 
 
-<div class="downloadable-image">
+
 
 ![](img1/16becdb1892f19c3b93479adf388f981aebba4fd.png)
 
@@ -1767,9 +1175,9 @@ const handleInfoClick = (cardId) => {
 
 
 
-<div class="javascript code-block code-block_theme_light">
 
-<div class="code-block__tools">
+
+
 
 
 
@@ -1826,7 +1234,7 @@ const handleLogoClick = () => {
 
 
 
-<div class="downloadable-image">
+
 
 ![](img1/0c0db619c3e185030d382902b1023a845a2656b2.png)
 
@@ -1867,7 +1275,7 @@ const handleLogoClick = () => {
 
 
 
-<div class="downloadable-image">
+
 
 ![](img1/e6be0bcfd8cf26e0bce187f5f0c287663d15975f.png)
 
@@ -1883,7 +1291,7 @@ const handleLogoClick = () => {
 
 
 
-<div class="downloadable-image">
+
 
 ![](img1/274e1c7160a234f2021b8e3d90e120a3f0a6c788.png)
 
@@ -1943,7 +1351,7 @@ JAVASCRIPT
   }, 
 ```
 
-<div>
+
 
 
 
@@ -1963,9 +1371,9 @@ JAVASCRIPT
 
 
 
-<div class="javascript code-block code-block_theme_light">
 
-<div class="code-block__tools">
+
+
 
 
 
@@ -1982,7 +1390,7 @@ JAVASCRIPT
 Published 
 ```
 
-<div>
+
 
 
 
@@ -1994,7 +1402,7 @@ Published
 
 
 
-<div class="downloadable-image">
+
 
 ![](img1/bf7f29621b9da1b8688bee2f5ab081314fbf3783.png)
 
